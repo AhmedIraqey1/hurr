@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "minAppVersion": 1,
+  "note": "قواعد إضافية فوق المدمجة في التطبيق. أي تعديل لازم يتوقّع بـ tools/rules/sign_rules.sh قبل الرفع.",
+  "appRules": [],
+  "browserUrlBarIds": {},
+  "reelsUrlPatterns": []
+}
