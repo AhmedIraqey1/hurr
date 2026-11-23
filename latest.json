@@ -1,9 +1,9 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.0-beta1",
+  "versionCode": 4,
+  "versionName": "1.0.0-beta2",
   "page": "https://ahmediraqey1.github.io/hurr/",
   "notes": {
-    "ar": "أول نسخة تجريبية من «حر» 🕊️",
-    "en": "First beta of Hurr 🕊️"
+    "ar": "استراحة الدفع لتطبيقات البنوك (زي إنستا باي) + قفل سناب شات Spotlight وفيديوهات إكس وثريدز + عدّاد في جزيرة شاومي",
+    "en": "Payment breaks for banking apps (like InstaPay) + blocking Snapchat Spotlight and full-screen videos in X and Threads + timer in the Xiaomi island"
   }
 }
