@@ -1,9 +1,9 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.0-beta2",
+  "versionCode": 5,
+  "versionName": "1.0.0-beta3",
   "page": "https://ahmediraqey1.github.io/hurr/",
   "notes": {
-    "ar": "استراحة الدفع لتطبيقات البنوك (زي إنستا باي) + قفل سناب شات Spotlight وفيديوهات إكس وثريدز + عدّاد في جزيرة شاومي",
-    "en": "Payment breaks for banking apps (like InstaPay) + blocking Snapchat Spotlight and full-screen videos in X and Threads + timer in the Xiaomi island"
+    "ar": "إنستا باي وتطبيقات الفلوس بقت بتفتح حتى من غير جلسة (من غير عقوبة). كارت الاستراحة بقى في الرئيسية كمان.",
+    "en": "InstaPay and money apps now open outside a session too (no penalty). The break card now shows on the home screen as well."
   }
 }
