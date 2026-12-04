@@ -31,6 +31,12 @@ code{background:#1A2438;padding:1px 6px;border-radius:6px;font-size:13px;overflo
 a{color:var(--sky)}
 hr{border:0;border-top:1px solid var(--line);margin:40px 0}
 .en{direction:ltr;text-align:left}
+details.help{margin:4px 0 0;text-align:center}
+details.help>summary{display:inline-block;cursor:pointer;color:var(--warn);font-size:15px;padding:6px 4px;list-style:none}
+details.help>summary::-webkit-details-marker{display:none}
+details.help>summary::after{content:" ▾";font-size:12px}
+details.help[open]>summary::after{content:" ▴"}
+details.help .card{text-align:start;margin-top:6px}
 footer{color:var(--muted);font-size:13px;text-align:center;margin-top:36px}
 </style>
 </head>
@@ -48,7 +54,24 @@ footer{color:var(--muted);font-size:13px;text-align:center;margin-top:36px}
 </div>
 
 <a class="cta" href="hurr.apk" download>حمّل «حر» لأندرويد</a>
-<p class="meta">النسخة <span id="ver">1.0.0-beta3</span> • <span id="size">1.6 MB</span> • أندرويد 8 أو أحدث • مجاني</p>
+<p class="meta">النسخة <span dir="ltr" id="ver">1.0.0-beta3</span> • <span dir="ltr" id="size">1.6 MB</span> • أندرويد 8 أو أحدث • مجاني</p>
+
+<details class="help" id="blocked">
+<summary>جوجل وقّف التثبيت؟</summary>
+<div class="card note">
+<p>ده طبيعي مع «حر»، ومش معناه إن فيه مشكلة.</p>
+<p>جوجل بيوقّف أي تطبيق متحمّل من برّه متجر Play وبيطلب صلاحية «إمكانية الوصول». ودي نفس الصلاحية اللي «حر» محتاجها عشان يعرف إنك فتحت الريلز ويقفلها.</p>
+<p>«حر» ما بيبعتش أي حاجة من شاشتك لأي حد، ومن غير إعلانات ولا حساب. (<a href="privacy.html">سياسة الخصوصية</a>)</p>
+<p><strong>عشان تثبّته:</strong></p>
+<ol>
+  <li>افتح <strong>Google Play</strong> ← صورة حسابك ← <strong>Play Protect</strong> ← ⚙️</li>
+  <li>اقفل <strong>«Scan apps with Play Protect»</strong> مؤقتاً (أو «فحص التطبيقات» لو موبايلك بالعربي).</li>
+  <li>افتح ملف «حر» تاني من «التنزيلات» وثبّته.</li>
+  <li><strong>رجّعها تاني</strong> ✓</li>
+</ol>
+<p>ولما «حر» ينزل على Google Play، مش هتحتاج الخطوات دي.</p>
+</div>
+</details>
 
 <h2>خطوات التثبيت</h2>
 <div class="card">
@@ -56,7 +79,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;margin-top:36px}
   <li><strong>دوس «حمّل».</strong> لو المتصفح قالك إن الملف ممكن يكون ضار، اختار «تحميل على أي حال» — ده بيظهر لأي تطبيق من برّه Google Play.</li>
   <li><strong>افتح الملف</strong> من إشعار التحميل أو من «التنزيلات».</li>
   <li>لو ظهرلك إن المتصفح مش مسموحله يثبّت تطبيقات: دوس <strong>«الإعدادات»</strong>، فعّل <strong>«السماح من هذا المصدر»</strong>، وارجع.</li>
-  <li>دوس <strong>«تثبيت»</strong>. لو Play Protect سألك، اختار «تفاصيل أكتر» ← «تثبيت على أي حال».</li>
+  <li>دوس <strong>«تثبيت»</strong>. لو Play Protect سألك، اختار «تفاصيل أكتر» ← «تثبيت على أي حال». ولو وقّف التثبيت خالص، شوف <a href="#blocked" data-open="blocked">«جوجل وقّف التثبيت؟»</a>.</li>
   <li><strong>افتح «حر»</strong> وكمّل خطوات «تجهيز الحماية» — التطبيق بيوديك لكل صفحة بنفسه.</li>
 </ol>
 </div>
@@ -90,9 +113,31 @@ footer{color:var(--muted);font-size:13px;text-align:center;margin-top:36px}
 <h2>Hurr — free your mind from Reels</h2>
 <p>Hurr blocks Reels and Shorts in Instagram, YouTube, Facebook, TikTok and browsers, with a lock session nobody can cancel — not even you. Messages, posts and regular videos keep working. The app is available in Arabic and English.</p>
 <p><a href="hurr.apk" download>Download for Android (APK)</a> — then open the file and tap Install. On Android 13+, if turning on the accessibility service is refused (“Restricted setting”), open Hurr's App info → ⋮ → “Allow restricted settings”, then turn it on again.</p>
+<details class="help" id="blocked-en">
+<summary>Google blocked the install?</summary>
+<div class="card note">
+<p>That's normal for Hurr, and it doesn't mean anything is wrong.</p>
+<p>Google stops any app downloaded from outside the Play Store that asks for the Accessibility permission. That's the same permission Hurr needs to notice when you open Reels and block them.</p>
+<p>Hurr never sends anything from your screen to anyone, and it has no ads and no account. (<a href="privacy.html">Privacy policy</a>)</p>
+<p><strong>To install it:</strong></p>
+<ol>
+  <li>Open <strong>Google Play</strong> → your profile picture → <strong>Play Protect</strong> → ⚙️</li>
+  <li>Turn off <strong>“Scan apps with Play Protect”</strong> for now.</li>
+  <li>Open the Hurr file again from Downloads and install it.</li>
+  <li><strong>Turn it back on</strong> ✓</li>
+</ol>
+<p>Once Hurr is on Google Play, you won't need these steps.</p>
+</div>
+</details>
 <p>No accounts, no ads, no tracking — see the <a href="privacy.html">privacy policy</a>. Questions or a Reel that wasn't blocked? Use the <a href="contact.html">contact form</a>.</p>
 </section>
 
+<script>
+// لينك «جوجل وقّف التثبيت؟» (أو فتح الصفحة على #blocked) بيفتح الشرح
+function openHelp(id){var d=document.getElementById(id);if(d){d.open=true;d.scrollIntoView({block:"start"});}}
+document.querySelectorAll("[data-open]").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();openHelp(a.getAttribute("data-open"));});});
+if(location.hash==="#blocked"||location.hash==="#blocked-en")openHelp(location.hash.slice(1));
+</script>
 <footer>© 2026 «حر» (Hurr) • <a href="contact.html">تواصل معانا / Contact</a> • <a href="privacy.html">الخصوصية / Privacy</a></footer>
 </main>
 </body>
