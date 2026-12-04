@@ -1,9 +1,9 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.0-beta3",
+  "versionCode": 6,
+  "versionName": "1.0.0-beta4",
   "page": "https://ahmediraqey1.github.io/hurr/",
   "notes": {
-    "ar": "إنستا باي وتطبيقات الفلوس بقت بتفتح حتى من غير جلسة (من غير عقوبة). كارت الاستراحة بقى في الرئيسية كمان.",
-    "en": "InstaPay and money apps now open outside a session too (no penalty). The break card now shows on the home screen as well."
+    "ar": "خيار «اقفل التطبيق بالكامل» لإنستجرام ويوتيوب وفيسبوك وسناب وإكس وثريدز. من غير جلسة، تطبيقات الفلوس بتفتح في هدوء من غير إشعار.",
+    "en": "New “Block the whole app” option for Instagram, YouTube, Facebook, Snapchat, X and Threads. Outside a session, money apps now open quietly with no notification."
   }
 }
