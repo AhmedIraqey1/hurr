@@ -3,142 +3,227 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>حر — حرر عقلك من الريلز</title>
-<meta name="description" content="«حر» بيقفل الريلز والشورتس في إنستجرام ويوتيوب وفيسبوك وتيك توك والمتصفحات، بجلسة محدش يقدر يلغيها — ولا إنت.">
+<title>حر — اقفل الريلز بجد</title>
+<meta name="description" content="«حر» تطبيق أندرويد بيقفل الريلز والشورتس في إنستجرام ويوتيوب وفيسبوك وتيك توك والمتصفحات، بجلسة محدش يقدر يلغيها — ولا إنت. الرسايل والبوستات شغالة عادي.">
+<meta name="theme-color" content="#0A111E">
+<meta property="og:title" content="حر — اقفل الريلز بجد">
+<meta property="og:description" content="بيقفل الريلز والشورتس بس، والباقي شغال عادي. مجاني ومن غير حسابات ولا إعلانات.">
+<meta property="og:image" content="icon.png">
 <link rel="icon" href="icon.png">
-<style>
-:root{--bg:#0B1220;--card:#121C2E;--line:#263247;--text:#EAF0F7;--muted:#8C99AD;--mint:#22D39B;--sky:#7FD8FF;--warn:#F5B94A}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,"Segoe UI",Tahoma,sans-serif;line-height:1.8}
-main{max-width:760px;margin:0 auto;padding:28px 16px 48px}
-header{text-align:center;padding:12px 0 8px}
-header img{width:190px;height:auto}
-.tag{color:var(--sky);opacity:.85;margin:-6px 0 0;font-size:15px}
-h1{font-size:28px;margin:18px 0 6px}
-h2{color:var(--sky);font-size:20px;margin:36px 0 10px}
-p{margin:8px 0}
-.lead{color:var(--muted)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin:16px 0}
-.cta{display:block;text-align:center;text-decoration:none;color:#06231A;font-weight:700;font-size:19px;padding:16px;border-radius:16px;background:linear-gradient(90deg,var(--sky),var(--mint));margin:18px 0 6px}
-.meta{text-align:center;color:var(--muted);font-size:14px;margin:0}
-ol{padding-inline-start:22px;margin:6px 0}
-ol li{margin:10px 0}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-.chip{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;background:#16284A}
-.note{border-color:rgba(245,185,74,.45)}
-.note strong{color:var(--warn)}
-code{background:#1A2438;padding:1px 6px;border-radius:6px;font-size:13px;overflow-wrap:anywhere}
-a{color:var(--sky)}
-hr{border:0;border-top:1px solid var(--line);margin:40px 0}
-.en{direction:ltr;text-align:left}
-details.help{margin:4px 0 0;text-align:center}
-details.help>summary{display:inline-block;cursor:pointer;color:var(--warn);font-size:15px;padding:6px 4px;list-style:none}
-details.help>summary::-webkit-details-marker{display:none}
-details.help>summary::after{content:" ▾";font-size:12px}
-details.help[open]>summary::after{content:" ▴"}
-details.help .card{text-align:start;margin-top:6px}
-footer{color:var(--muted);font-size:13px;text-align:center;margin-top:36px}
-</style>
+<link rel="alternate" hreflang="en" href="en.html">
+<link rel="stylesheet" href="style.css?v=1">
 </head>
 <body>
-<main>
-<header>
-  <img src="logo.svg" alt="حُرّ">
-  <p class="tag">حرر عقلك</p>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#"><img src="logo.svg" alt="">حر</a>
+    <nav class="nav">
+      <a href="#how">إزاي بيشتغل</a>
+      <a href="#features">المميزات</a>
+      <a href="#install">التثبيت والتجهيز</a>
+      <a href="#faq">أسئلة</a>
+    </nav>
+    <a class="lang" href="en.html" hreflang="en" lang="en">English</a>
+    <a class="btn sm" href="hurr.apk" download>حمّل</a>
+  </div>
 </header>
 
-<h1>اقفل الريلز… بجد</h1>
-<p class="lead">«حر» بيقفل الريلز والشورتس في إنستجرام ويوتيوب وفيسبوك وتيك توك والمتصفحات. بتختار المدة بنفسك، وبعدها محدش يقدر يلغيها — ولا إنت. الرسايل والبوستات والفيديوهات العادية شغالة عادي.</p>
-<div class="chips">
-  <span class="chip">ريلز إنستجرام</span><span class="chip">شورتس يوتيوب</span><span class="chip">ريلز فيسبوك</span><span class="chip">تيك توك</span><span class="chip">الريلز في المتصفحات</span>
-</div>
-
-<a class="cta" href="hurr.apk" download>حمّل «حر» لأندرويد</a>
-<p class="meta">النسخة <span dir="ltr" id="ver">1.0.0-beta5</span> • <span dir="ltr" id="size">3.0 MB</span> • أندرويد 8 أو أحدث • مجاني</p>
-
-<details class="help" id="blocked">
-<summary>جوجل وقّف التثبيت؟</summary>
-<div class="card note">
-<p>ده طبيعي مع «حر»، ومش معناه إن فيه مشكلة.</p>
-<p>جوجل بيوقّف أي تطبيق متحمّل من برّه متجر Play وبيطلب صلاحية «إمكانية الوصول». ودي نفس الصلاحية اللي «حر» محتاجها عشان يعرف إنك فتحت الريلز ويقفلها.</p>
-<p>«حر» ما بيبعتش أي حاجة من شاشتك لأي حد، ومن غير إعلانات ولا حساب. (<a href="privacy.html">سياسة الخصوصية</a>)</p>
-<p><strong>عشان تثبّته:</strong></p>
-<ol>
-  <li>افتح <strong>Google Play</strong> ← صورة حسابك ← <strong>Play Protect</strong> ← ⚙️</li>
-  <li>اقفل <strong>«Scan apps with Play Protect»</strong> مؤقتاً (أو «فحص التطبيقات» لو موبايلك بالعربي).</li>
-  <li>افتح ملف «حر» تاني من «التنزيلات» وثبّته.</li>
-  <li><strong>رجّعها تاني</strong> ✓</li>
-</ol>
-<p>ولما «حر» ينزل على Google Play، مش هتحتاج الخطوات دي.</p>
-</div>
-</details>
-
-<h2>خطوات التثبيت</h2>
-<div class="card">
-<ol>
-  <li><strong>دوس «حمّل».</strong> لو المتصفح قالك إن الملف ممكن يكون ضار، اختار «تحميل على أي حال» — ده بيظهر لأي تطبيق من برّه Google Play.</li>
-  <li><strong>افتح الملف</strong> من إشعار التحميل أو من «التنزيلات».</li>
-  <li>لو ظهرلك إن المتصفح مش مسموحله يثبّت تطبيقات: دوس <strong>«الإعدادات»</strong>، فعّل <strong>«السماح من هذا المصدر»</strong>، وارجع.</li>
-  <li>دوس <strong>«تثبيت»</strong>. لو Play Protect سألك، اختار «تفاصيل أكتر» ← «تثبيت على أي حال». ولو وقّف التثبيت خالص، شوف <a href="#blocked" data-open="blocked">«جوجل وقّف التثبيت؟»</a>.</li>
-  <li><strong>افتح «حر»</strong> وكمّل خطوات «تجهيز الحماية» — التطبيق بيوديك لكل صفحة بنفسه.</li>
-</ol>
-</div>
-
-<div class="card note">
-<p><strong>مهم — «إعداد محظور» عند تفعيل الخدمة:</strong> أندرويد 13 وأحدث بيمنع تفعيل «إمكانية الوصول» للتطبيقات اللي اتحمّلت من لينك. الحل:</p>
-<ol>
-  <li>جرّب تفعّل «حر» في إمكانية الوصول مرة (هيقولك «إعداد محظور» أو «تم رفض الوصول» — دوس موافق).</li>
-  <li>افتح <strong>معلومات التطبيق</strong> لـ «حر» (التطبيق فيه زرار بيوديك هناك).</li>
-  <li>دوس النقط <strong>⋮</strong> فوق ← <strong>«السماح بالإعدادات المقيّدة»</strong>.</li>
-  <li>ارجع فعّل الخدمة — هتشتغل عادي.</li>
-</ol>
-<p><strong>شاومي وريدمي وبوكو:</strong> لازم كمان «التشغيل التلقائي» و«البطارية: بلا قيود»، وإلا الموبايل بيوقف الحماية. التطبيق بيوديك ليهم.</p>
-</div>
-
-<h2>التحديثات</h2>
-<p>لما تنزل نسخة جديدة، «حر» هيقولك في الصفحة الرئيسية. حمّلها من هنا وثبّتها فوق القديمة — إعداداتك وإحصائياتك هتفضل زي ما هي. (التحديث بيتقفل أثناء جلسة القفل، فحدّث بعد ما الجلسة تخلص.)</p>
-
-<h2>أمان وخصوصية</h2>
-<p>«حر» <strong>ما بيجمعش أي بيانات</strong>: مفيش حسابات ولا إعلانات ولا تتبّع، وكل حاجة بتحصل على موبايلك بس — إلا لو إنت طلبت مساعدة بنفسك. التفاصيل في <a href="privacy.html">سياسة الخصوصية</a>.</p>
-<p>عشان تتأكد إن الملف ده بتاعنا ومحدش عدّل فيه، بصمته (SHA-256):<br><code id="sha">3168896a5ad0f6acf6a83e6f6688a782ffd28fa37772fccf88d7efd7de8a0c2a</code></p>
-
-<h2>أسئلة</h2>
-<p><strong>ليه مش على Google Play؟</strong> قريب إن شاء الله. لحد ما ننزل هناك، ده الطريق الرسمي للتحميل.</p>
-<p><strong>ليه بيطلب صلاحيات كتير؟</strong> عشان يعرف إمتى إنت فاتح شاشة ريلز ويقفلها، وعشان محدش يقدر يمسحه أو يوقفه أثناء الجلسة. كل صلاحية مشروحة جوه التطبيق قبل ما تفعّلها.</p>
-<p><strong>عندي مشكلة أو ريل ما اتقفلش؟</strong> ابعتلنا من <a href="contact.html">فورم التواصل</a> — مش لازم تكتب اسمك ولا إيميلك.</p>
-<p><strong>أقدر ألغي الجلسة؟</strong> لأ — ودي الفكرة. تقدر تزوّد المدة بس. ابدأ بجلسة قصيرة (ساعة مثلاً) لحد ما تتعوّد.</p>
-
-<hr>
-<section class="en" lang="en">
-<h2>Hurr — free your mind from Reels</h2>
-<p>Hurr blocks Reels and Shorts in Instagram, YouTube, Facebook, TikTok and browsers, with a lock session nobody can cancel — not even you. Messages, posts and regular videos keep working. The app is available in Arabic and English.</p>
-<p><a href="hurr.apk" download>Download for Android (APK)</a> — then open the file and tap Install. On Android 13+, if turning on the accessibility service is refused (“Restricted setting”), open Hurr's App info → ⋮ → “Allow restricted settings”, then turn it on again.</p>
-<details class="help" id="blocked-en">
-<summary>Google blocked the install?</summary>
-<div class="card note">
-<p>That's normal for Hurr, and it doesn't mean anything is wrong.</p>
-<p>Google stops any app downloaded from outside the Play Store that asks for the Accessibility permission. That's the same permission Hurr needs to notice when you open Reels and block them.</p>
-<p>Hurr never sends anything from your screen to anyone, and it has no ads and no account. (<a href="privacy.html">Privacy policy</a>)</p>
-<p><strong>To install it:</strong></p>
-<ol>
-  <li>Open <strong>Google Play</strong> → your profile picture → <strong>Play Protect</strong> → ⚙️</li>
-  <li>Turn off <strong>“Scan apps with Play Protect”</strong> for now.</li>
-  <li>Open the Hurr file again from Downloads and install it.</li>
-  <li><strong>Turn it back on</strong> ✓</li>
-</ol>
-<p>Once Hurr is on Google Play, you won't need these steps.</p>
-</div>
-</details>
-<p>No accounts, no ads, no tracking, and nothing leaves your phone unless you ask for help yourself — see the <a href="privacy.html">privacy policy</a>. Questions or a Reel that wasn't blocked? Use the <a href="contact.html">contact form</a>.</p>
+<main>
+<!-- ===== الهيرو ===== -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">تطبيق أندرويد مجاني</span>
+      <h1>اقفل الريلز… <span>بجد.</span></h1>
+      <p class="lead">«حر» بيقفل الريلز والشورتس في إنستجرام ويوتيوب وفيسبوك وتيك توك والمتصفحات. بتختار المدة بنفسك، وبعدها محدش يقدر يلغيها — ولا إنت. الرسايل والبوستات والفيديوهات العادية شغالة عادي.</p>
+      <div class="cta-row">
+        <a class="btn" href="hurr.apk" download>⬇ حمّل «حر» لأندرويد</a>
+        <a class="btn ghost" href="#install">شرح التثبيت بالصور</a>
+      </div>
+      <p class="meta">النسخة <span dir="ltr" id="ver">1.0.0-beta5</span> • <span dir="ltr" id="size">3.0 MB</span> • أندرويد 8 أو أحدث</p>
+      <ul class="trust">
+        <li>من غير حسابات</li><li>من غير إعلانات</li><li>شاشتك ما بتطلعش من موبايلك</li><li>عربي وإنجليزي</li>
+      </ul>
+    </div>
+    <div class="phones" aria-hidden="true">
+      <div class="phone p2"><img src="img/a5-blocked.jpg" alt=""></div>
+      <div class="phone p1"><img src="img/a1-home.jpg" alt=""></div>
+    </div>
+  </div>
 </section>
 
-<script>
-// لينك «جوجل وقّف التثبيت؟» (أو فتح الصفحة على #blocked) بيفتح الشرح
-function openHelp(id){var d=document.getElementById(id);if(d){d.open=true;d.scrollIntoView({block:"start"});}}
-document.querySelectorAll("[data-open]").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();openHelp(a.getAttribute("data-open"));});});
-if(location.hash==="#blocked"||location.hash==="#blocked-en")openHelp(location.hash.slice(1));
-</script>
-<footer>© 2026 «حر» (Hurr) • <a href="contact.html">تواصل معانا / Contact</a> • <a href="privacy.html">الخصوصية / Privacy</a></footer>
+<!-- ===== إزاي بيشتغل ===== -->
+<section id="how" class="alt">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker">3 خطوات</span>
+      <h2>إزاي بيشتغل</h2>
+      <p>بتبدأ جلسة قفل في أقل من دقيقة، وبعدها «حر» بيشتغل لوحده في الخلفية.</p>
+    </div>
+    <div class="how">
+      <div class="c"><div class="n">1</div><h3>اختار اللي يتقفل</h3><p>الريلز بس، أو التطبيق كله لو عايز. لكل منصة اختيارها.</p><img src="img/a2-platforms.jpg" alt="شاشة اختيار المنصات اللي هتتقفل" loading="lazy"></div>
+      <div class="c"><div class="n">2</div><h3>اختار المدة</h3><p>من نص ساعة لسنة، أو «لحد ميعاد» زي امتحان أو تسليم شغل.</p><img src="img/a3-duration.jpg" alt="شاشة اختيار مدة الجلسة" loading="lazy"></div>
+      <div class="c"><div class="n">3</div><h3>أكّد وابدأ</h3><p>من اللحظة دي مفيش إلغاء ولا تقليل. تقدر تزوّد المدة بس.</p><img src="img/a4-confirm.jpg" alt="شاشة تأكيد الجلسة" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== المميزات ===== -->
+<section id="features">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker">المميزات</span>
+      <h2>بيقفل الريلز بس، والباقي شغال عادي</h2>
+      <p>مش بنقفلك الموبايل. بنشيل الحاجة اللي بتسرق وقتك، وبنسيبلك الباقي.</p>
+    </div>
+    <div class="feats">
+      <div class="f wide">
+        <div><div class="i">🎯</div><h3>كل أماكن الفيديو القصير</h3><p>الرسايل والبوستات والستوري والفيديوهات العادية بتفضل شغالة.</p></div>
+        <div class="chips">
+          <span class="chip">ريلز إنستجرام</span><span class="chip">شورتس يوتيوب</span><span class="chip">ريلز فيسبوك</span><span class="chip">ريلز في فيد فيسبوك</span><span class="chip">سبوتلايت سناب شات</span><span class="chip">فيديو X ملو الشاشة</span><span class="chip">فيديو ثريدز</span><span class="chip">تيك توك</span><span class="chip">تطبيقات فيديو قصير تانية</span><span class="chip">الريلز في المتصفحات</span><span class="chip">ReVanced و NewPipe</span>
+        </div>
+      </div>
+      <div class="f"><div class="i">🔒</div><h3>قفل ما يتلغيش</h3><p>مفيش زرار إلغاء. «حر» ما يتمسحش وصفحات الإعدادات الحساسة بتتقفل طول الجلسة، والتايمر ما بيتأثرش بتغيير الساعة ولا بإعادة التشغيل.</p></div>
+      <div class="f"><div class="i">🧱</div><h3>اقفل التطبيق كله لو عايز</h3><p>لكل منصة اختيار «اقفلها بالكامل» لو الريلز مش كفاية.</p></div>
+      <div class="f"><div class="i">💳</div><h3>استراحة لتطبيقات الفلوس</h3><p>إنستا باي وتطبيقات البنوك بتفتح لـ 10 دقايق تدفع فيهم، حتى وإنت في جلسة.</p></div>
+      <div class="f"><div class="i">📊</div><h3>إحصائيات وإنجازات</h3><p>محاولات اتمنعت، ووقت رجعلك، وسلسلة أيام 🔥، و10 إنجازات، وويدجت للعدّاد.</p></div>
+      <div class="f"><div class="i">💬</div><h3>شاشة حجب بتفكّرك</h3><p>رسالة مختلفة كل مرة: عامة، أو دينية، أو مضحكة، أو رسايل إنت بتكتبها لنفسك.</p></div>
+      <div class="f"><div class="i">⚖️</div><h3>عقوبة لو الحماية اتقطعت</h3><p>اختيارية: 24 ساعة زيادة لو حد قفل صلاحية في نص الجلسة.</p></div>
+      <div class="f"><div class="i">🛟</div><h3>مساعدة لو حصلت مشكلة</h3><p>من الإعدادات ← «محتاج مساعدة؟» تقدر تطلب مساعدة لو حصلت مشكلة في جلستك. بيتبعت بس لو إنت طلبت.</p></div>
+      <div class="f"><div class="i">🔐</div><h3>خصوصيتك الأول</h3><p>مفيش حسابات ولا إعلانات ولا تتبّع. قراية الشاشة بتحصل على موبايلك ومش بتتسجل.</p></div>
+    </div>
+
+    <div class="head" style="margin-top:56px"><h2 style="font-size:24px">من جوه التطبيق</h2></div>
+    <div class="gallery">
+      <figure><img src="img/a5-blocked.jpg" alt="شاشة الحجب" loading="lazy"><figcaption>شاشة الحجب</figcaption></figure>
+      <figure><img src="img/a1-home.jpg" alt="الصفحة الرئيسية" loading="lazy"><figcaption>الرئيسية</figcaption></figure>
+      <figure><img src="img/a6-stats.jpg" alt="الإحصائيات" loading="lazy"><figcaption>الإحصائيات</figcaption></figure>
+      <figure><img src="img/a7-achievements.jpg" alt="الإنجازات" loading="lazy"><figcaption>الإنجازات</figcaption></figure>
+      <figure><img src="img/a9-settings.jpg" alt="الإعدادات" loading="lazy"><figcaption>تطبيقات الفلوس</figcaption></figure>
+      <figure><img src="img/a8-messages.jpg" alt="رسالة شاشة الحجب" loading="lazy"><figcaption>رسايل الحجب</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===== التثبيت والتجهيز ===== -->
+<section id="install" class="alt guide">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker">خطوة بخطوة بالصور</span>
+      <h2>التثبيت والتجهيز</h2>
+      <p>بيتعمل مرة واحدة بس، وبياخد حوالي 5 دقايق. الصور من موبايل شاومي، وفي الموبايلات التانية الأسامي ممكن تختلف شوية.</p>
+    </div>
+
+    <details open id="download">
+      <summary><span class="ic">⬇</span>1. التحميل والتثبيت<span class="tag">دقيقة</span></summary>
+      <div class="gbody">
+        <ol class="steps">
+          <li><b>دوس «حمّل»</b><span>من الصفحة دي على موبايلك.</span><img src="img/i1-site.jpg" alt="زرار التحميل" loading="lazy"></li>
+          <li><b>«التنزيل على أي حال»</b><span>كروم بيقول كده لأي تطبيق من برّه Google Play. ده طبيعي.</span><img src="img/i2-warning.jpg" alt="تحذير كروم" loading="lazy"></li>
+          <li><b>افتح الملف</b><span>من إشعار التحميل، أو من كروم ← ⋮ ← التنزيلات ← hurr.apk.</span><img src="img/i3-downloads.jpg" alt="ملف hurr.apk في التنزيلات" loading="lazy"></li>
+          <li><b>دوس «تثبيت»</b><span>لو قالك إن المتصفح مش مسموحله يثبّت: دوس «الإعدادات» ← فعّل «السماح من هذا المصدر» ← ارجع.</span><img src="img/i4-install.jpg" alt="رسالة تثبيت التطبيق" loading="lazy"></li>
+        </ol>
+        <p class="tip"><strong>بعدها:</strong> لو اتثبّت عادي، روح على طول لـ <a href="#setup">«تجهيز الحماية»</a>. لو ظهرتلك رسالة «App blocked to protect your device»، كمّل في الخطوة اللي جاية.</p>
+      </div>
+    </details>
+
+    <details class="warn" id="blocked">
+      <summary><span class="ic">🛡</span>2. جوجل وقّف التثبيت؟<span class="tag">لو ظهرتلك بس</span></summary>
+      <div class="gbody">
+        <p>ده طبيعي مع «حر»، ومش معناه إن فيه مشكلة. Google Play Protect بيوقّف أي تطبيق متحمّل من برّه المتجر وبيطلب صلاحية «إمكانية الوصول»، ودي نفس الصلاحية اللي «حر» محتاجها عشان يعرف إنك فتحت الريلز ويقفلها. الحل إنك توقّف الفحص شوية، تثبّت، وترجّعه.</p>
+        <ol class="steps">
+          <li><b>الرسالة دي</b><span>دوس «Got it».</span><img src="img/i5-blocked.jpg" alt="رسالة Play Protect" loading="lazy"></li>
+          <li><b>افتح Google Play</b><span>دوس صورة حسابك فوق ← «Play Protect».</span><img src="img/p1-play-menu.jpg" alt="قايمة حساب Google Play" loading="lazy"></li>
+          <li><b>دوس الترس ⚙️</b><span>فوق على الجنب.</span><img src="img/p2-play-protect.jpg" alt="صفحة Play Protect" loading="lazy"></li>
+          <li><b>اقفل «Scan apps with Play Protect»</b><span>أو «فحص التطبيقات باستخدام Play Protect» لو موبايلك بالعربي.</span><img src="img/p3-protect-settings.jpg" alt="إعدادات Play Protect" loading="lazy"></li>
+          <li><b>اختار «Pause»</b><span>«إيقاف مؤقت»: الفحص بيرجع لوحده تاني يوم.</span><img src="img/p4-pause.jpg" alt="إيقاف الفحص مؤقتاً" loading="lazy"></li>
+          <li><b>ثبّت «حر»</b><span>ارجع افتح hurr.apk من التنزيلات وثبّته.</span><img src="img/p5-paused.jpg" alt="الفحص متوقف" loading="lazy"></li>
+          <li><b>رجّع الفحص ✓</b><span>افتح نفس الصفحة وشغّل الزرار تاني.</span><img src="img/p6-restored.jpg" alt="الفحص رجع شغال" loading="lazy"></li>
+        </ol>
+        <p class="tip"><strong>«حر» آمن:</strong> ما بيبعتش أي حاجة من شاشتك لأي حد، ومن غير إعلانات ولا حساب (<a href="privacy.html">سياسة الخصوصية</a>). ولما ينزل على Google Play مش هتحتاج الخطوات دي.</p>
+      </div>
+    </details>
+
+    <details id="setup">
+      <summary><span class="ic">⚙️</span>3. تجهيز الحماية<span class="tag">3–4 دقايق</span></summary>
+      <div class="gbody">
+        <p>افتح «حر» ودوس «جهّز الحماية». التطبيق بيوديك لكل صفحة بنفسه. دي الخطوات بالترتيب:</p>
+        <ol class="steps">
+          <li><b>شاشة «تجهيز الحماية»</b><span>كل خطوة جنبها زرار. ابدأ من فوق.</span><img src="img/s1-setup.jpg" alt="شاشة تجهيز الحماية" loading="lazy"></li>
+          <li><b>اقرا ووافق</b><span>«حر» بيشرحلك هيعمل إيه بالصلاحية قبل ما تفعّلها.</span><img src="img/s2-disclosure.jpg" alt="شرح الصلاحية قبل التفعيل" loading="lazy"></li>
+          <li><b>إمكانية الوصول ← Hurr</b><span>في شاومي: Downloaded apps ← Hurr. لو مكتوب تحته «Controlled by Restricted Setting» كمّل الخطوة اللي جاية.</span><img src="img/s3-a11y-list.jpg" alt="Hurr في إمكانية الوصول" loading="lazy"></li>
+          <li><b>«App was denied access»؟</b><span>ده أندرويد 13 وأحدث مع أي تطبيق من برّه المتجر. دوس «Close».</span><img src="img/s4-denied.jpg" alt="رسالة تم رفض الوصول" loading="lazy"></li>
+          <li><b>اسمح بالإعدادات المقيّدة</b><span>من «حر» دوس «افتح» جنب الخطوة 2، وانزل لآخر الصفحة ← شغّل «Allow restricted settings». (في موبايلات تانية: النقط ⋮ فوق.)</span><img src="img/s5-restricted.jpg" alt="السماح بالإعدادات المقيّدة" loading="lazy"></li>
+          <li><b>شغّل «Use Hurr»</b><span>ارجع لصفحة Hurr في إمكانية الوصول وشغّل الزرار.</span><img src="img/s6-a11y-hurr.jpg" alt="تشغيل خدمة Hurr" loading="lazy"></li>
+          <li><b>رسالة «Danger» من شاومي</b><span>علّم على المربع، واستنى العداد، ودوس OK. شاومي بيظهرها لأي صلاحية مهمة.</span><img src="img/s7-danger.jpg" alt="تحذير شاومي" loading="lazy"></li>
+          <li><b>الخدمة شغالة ✓</b><span>ارجع لـ «حر» هتلاقي علامة ✓.</span><img src="img/s8-a11y-on.jpg" alt="الخدمة شغالة" loading="lazy"></li>
+          <li><b>بيانات الاستخدام</b><span>دوس «فعّل» ← شغّل «Permit access to app usage data» ← نفس رسالة Danger.</span><img src="img/s9-usage.jpg" alt="الوصول لبيانات الاستخدام" loading="lazy"></li>
+          <li><b>منع الحذف</b><span>دوس «Activate this device admin app». ده بيمنع مسح «حر» وإنت في جلسة، وبيتلغي لوحده لما الجلسة تخلص.</span><img src="img/s10-admin.jpg" alt="تفعيل منع الحذف" loading="lazy"></li>
+          <li><b>متتخضش من الرسالة دي</b><span>شاومي بيكتب نفس القايمة لأي تطبيق. «حر» <strong>مش بيطلب</strong> مسح البيانات ولا الكاميرا ولا قفل الشاشة. علّم واستنى ودوس OK.</span><img src="img/s11-admin-danger.jpg" alt="تحذير شاومي لمنع الحذف" loading="lazy"></li>
+          <li><b>البطارية: بلا قيود</b><span>دوس «افتح» ← Power ← اختار «No restrictions».</span><img src="img/s12-battery.jpg" alt="البطارية بلا قيود" loading="lazy"></li>
+          <li><b>التشغيل التلقائي</b><span>دوس «افتح» ← 🔍 اكتب Hurr ← شغّل الزرار. من غيره شاومي بيوقف الحماية.</span><img src="img/s13-autostart.jpg" alt="التشغيل التلقائي" loading="lazy"></li>
+          <li><b>كله ✓</b><span>ارجع للرئيسية هتلاقي «الحماية: جاهزة». ابدأ أول جلسة!</span><img src="img/s14-ready.jpg" alt="كل الخطوات خلصت" loading="lazy"></li>
+        </ol>
+        <p class="note"><strong>موبايلك مش شاومي؟</strong> نفس الخطوات بالظبط، بس من غير رسايل «Danger» ومن غير «التشغيل التلقائي». وفي سامسونج «الإعدادات المقيّدة» بتلاقيها في معلومات التطبيق ← النقط ⋮ فوق.</p>
+      </div>
+    </details>
+
+    <details id="update">
+      <summary><span class="ic">🔄</span>التحديثات<span class="tag">لوحدها</span></summary>
+      <div class="gbody">
+        <p>لما تنزل نسخة جديدة، «حر» هيقولك في الصفحة الرئيسية. حمّلها من هنا وثبّتها فوق القديمة، وإعداداتك وإحصائياتك هتفضل زي ما هي. التحديث بيتقفل أثناء جلسة القفل، فحدّث بعد ما الجلسة تخلص.</p>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- ===== أسئلة ===== -->
+<section id="faq">
+  <div class="wrap split">
+    <div class="faq">
+      <div class="head"><span class="kicker">أسئلة</span><h2>أسئلة بتتسأل كتير</h2></div>
+      <details><summary>أقدر ألغي الجلسة؟</summary><p>لأ، ودي الفكرة. تقدر تزوّد المدة بس. ابدأ بجلسة قصيرة (ساعة مثلاً) لحد ما تتعوّد.</p></details>
+      <details><summary>ليه بيطلب صلاحيات كتير؟</summary><p>«إمكانية الوصول» عشان يعرف إمتى إنت فاتح شاشة ريلز ويقفلها. «بيانات الاستخدام» عشان يعرف التطبيق اللي قدّامك. «منع الحذف» عشان محدش يمسحه وإنت في جلسة. وكل صلاحية مشروحة جوه التطبيق قبل ما تفعّلها.</p></details>
+      <details><summary>حصلت مشكلة في جلستي (عقوبة ظلم أو تايمر غلط)؟</summary><p>افتح الإعدادات ← «محتاج مساعدة؟» ووافق، هيظهرلك كود. ابعتلنا الكود من <a href="contact.html">فورم التواصل</a> وهنصلّحها من غير ما نشوف أي حاجة من شاشتك.</p></details>
+      <details><summary>ريل ما اتقفلش؟</summary><p>ابعتلنا من <a href="contact.html">فورم التواصل</a> واكتب التطبيق ونوع الموبايل. مش لازم اسمك ولا إيميلك.</p></details>
+      <details><summary>ليه مش على Google Play؟</summary><p>قريب إن شاء الله. لحد ما ننزل هناك، الصفحة دي هي الطريق الرسمي للتحميل.</p></details>
+      <details><summary>بيشتغل على أي موبايل؟</summary><p>أي أندرويد 8 أو أحدث. اتجرّب على شاومي وسامسونج وهونر.</p></details>
+    </div>
+    <div>
+      <div class="box">
+        <h3>🔐 أمان وخصوصية</h3>
+        <p>«حر» ما بيجمعش أي بيانات: مفيش حسابات ولا إعلانات ولا تتبّع، وكل حاجة بتحصل على موبايلك بس — إلا لو إنت طلبت مساعدة بنفسك. التفاصيل في <a href="privacy.html">سياسة الخصوصية</a>.</p>
+        <p style="margin:0">عشان تتأكد إن الملف ده بتاعنا ومحدش عدّل فيه، بصمته (SHA-256):<br><code id="sha">3168896a5ad0f6acf6a83e6f6688a782ffd28fa37772fccf88d7efd7de8a0c2a</code></p>
+      </div>
+      <div class="box" style="margin-top:20px">
+        <h3>💬 تواصل معانا</h3>
+        <p style="margin:0">سؤال أو مشكلة أو اقتراح؟ ابعتلنا من <a href="contact.html">فورم التواصل</a> — مش لازم تكتب اسمك.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="final alt">
+  <div class="wrap">
+    <h2>جاهز تتحرر؟</h2>
+    <p>مجاني، ومن غير حسابات، وبياخد 5 دقايق تجهيز.</p>
+    <a class="btn" href="hurr.apk" download>⬇ حمّل «حر» لأندرويد</a>
+  </div>
+</section>
 </main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 «حر» (Hurr)</span>
+    <a href="privacy.html">سياسة الخصوصية</a>
+    <a href="contact.html">تواصل معانا</a>
+    <a href="en.html" lang="en">English</a>
+    <span class="sp">«حر» تطبيق مستقل ومش تابع لإنستجرام أو يوتيوب أو فيسبوك أو تيك توك.</span>
+  </div>
+</footer>
+
+<div class="lb" id="lb"><img alt=""></div>
+<script src="site.js?v=1"></script>
 </body>
 </html>
