@@ -1,9 +1,9 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.0-beta4",
+  "versionCode": 7,
+  "versionName": "1.0.0-beta5",
   "page": "https://ahmediraqey1.github.io/hurr/",
   "notes": {
-    "ar": "خيار «اقفل التطبيق بالكامل» لإنستجرام ويوتيوب وفيسبوك وسناب وإكس وثريدز. من غير جلسة، تطبيقات الفلوس بتفتح في هدوء من غير إشعار.",
-    "en": "New “Block the whole app” option for Instagram, YouTube, Facebook, Snapchat, X and Threads. Outside a session, money apps now open quietly with no notification."
+    "ar": "زرار «محتاج مساعدة؟» في الإعدادات: لو حصلت مشكلة في جلستك (عقوبة ظلم أو تايمر غلط)، المطوّر يقدر يصلّحها لك بعد ما توافق.",
+    "en": "New “Need help?” button in Settings: if something goes wrong in your session (an unfair penalty or a wrong timer), the developer can fix it once you agree."
   }
 }
